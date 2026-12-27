@@ -6,6 +6,8 @@
 
 ## 教材を利用する
 
+[配布用QRカード PDF](https://metaborin.github.io/wakayama-exam/pdf/cards.pdf) をA4で印刷し、点線で4枚に切り分けると、問題とリスニングのURLを配布できます。
+
 - [印刷画面](https://metaborin.github.io/wakayama-exam/#print)で教科と教材の種類を選べます。問題と解答用紙の5教科セットはA4で40ページ、両面で20枚です。[PDFでも開けます](https://metaborin.github.io/wakayama-exam/pdf/all-set.pdf)。
 - [英語リスニング](https://metaborin.github.io/wakayama-exam/#listening)は全10問、25点です。最初に音声テストをしてください。通し再生では問1を各1回、問2と問3を各2回放送します。問題用紙にもリスニング画面のQRコードがあります。スマートフォンでは再生に合わせて問題がスクロールします。チェックを外すと手動で移動できます。採点後は解説から小問ごとの聞き直しもできます。
 - [自己採点](https://metaborin.github.io/wakayama-exam/#score)では大問別の入力や、解答例と解説を使った小問別の採点ができます。各教科50分・100点、合計500点です。
