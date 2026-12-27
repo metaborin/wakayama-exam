@@ -244,6 +244,11 @@ progress::-moz-progress-bar {background: var(--teal); border-radius: 8px}
 #meter {height: 6px}
 .voice-tools {margin: 15px 4px 24px; line-height: 1.65; display: flex; align-items: baseline; gap: 10px; justify-content: space-between; flex-wrap: wrap}
 .voice-tools button,.voice-tools summary {font-size: .87rem}
+.follow {display: inline-flex; align-items: center; gap: 6px; color: var(--sub); font-size: .83rem; cursor: pointer}
+.follow input {width: 16px; height: 16px; margin: 0}
+.playing-now {border-color: #328b7b; box-shadow: 0 0 0 2px #328b7b36}
+.playing-now .question b {color: white; background: var(--teal)}
+.replay {min-height: 36px; margin-top: 5px; font-size: .89rem}
 #voiceBox[open] {width: 100%}
 .voice-info {margin-top: 8px; padding: 14px 20px; border-radius: 12px; background: #ecf3f1}
 .voice-info p {margin-bottom: 7px}
@@ -527,6 +532,7 @@ progress::-moz-progress-bar {background: var(--teal); border-radius: 8px}
   .ann-line {font-size: .82rem; margin-block: 8px}
   .voice-tools {margin: 13px 0 18px; gap: 6px}
   .voice-tools button,.voice-tools summary {font-size: .82rem}
+  .follow {font-size: .79rem; order: 1}
   .voices {grid-template-columns: 100%; gap: 3px}
   .quiz-header {gap: 7px}
   #parts {width: 100%}

@@ -45,6 +45,7 @@ export function initListening({items,speech,timeline},startEnglish){
       '<p class="help">端末の英語読み上げ機能を使います。音量と英語音声の設定を確かめ、音声テストをしてください。再生中はこの画面を開いたままにします。端末によって声や再生時間が変わります。</p>'+
       '<p class="help">音声が使えない場合は、別の方に台本を読んでもらうこともできます。台本には解答の手がかりが含まれます。</p>'+
       '<div class="action-row">'+pdfLink('pdf/script.pdf','放送台本 PDF')+'<button class="link" data-pages="a29,a30">'+icon('printer')+'台本を印刷</button></div></div></details>'+
+      '<label class="follow"><input type="checkbox" id="follow" '+(matchMedia('(max-width:760px)').matches?'checked':'')+'>放送中の小問に自動スクロール</label>'+
       '<button class="link" id="englishStart">'+icon('timer')+'英語50分の計測と同時に再生</button></div>'+
     '<div id="outcome" hidden></div>'+
     '<div class="quiz-header"><div class="segments" id="parts">'+allParts.map(p=>'<button data-part="'+p+'"><b>問'+p+'</b><span>'+titles[p]+'</span><small id="tally'+p+'"></small></button>').join('')+
@@ -79,10 +80,11 @@ export function initListening({items,speech,timeline},startEnglish){
       return '<label class="choice'+indicator+'"><input type="radio" name="answer'+i+'" data-index="'+i+'" value="'+v+'" '+(selected?'checked':'')+(graded?' disabled':'')+'>'+
         '<span class="letter">'+v+'</span>'+(picture?'<span class="sr">'+alternatives[i][j]+'</span><span aria-hidden="true" class="picture">'+value+'</span>':'<span lang="en">'+value+'</span>')+'</label>';
     }).join('');
-    return '<fieldset class="quiz-card"><legend class="sr">問'+part+' No. '+item.num+'　'+item.prompt+'</legend>'+
+    return '<fieldset class="quiz-card" id="task'+i+'"><legend class="sr">問'+part+' No. '+item.num+'　'+item.prompt+'</legend>'+
       '<div class="question"><b>No. '+item.num+'</b><span '+(part===3?'lang="en"':'')+'>'+item.prompt+'</span>'+mark+'</div>'+
       '<div class="choices '+(picture?'pictures':'words')+'">'+opts+'</div>'+
       (graded?'<div class="reason"><b>正答 '+item.answer+'　</b>あなたの解答 '+(answers[i]||'なし')+'　'+points()[i]+' / '+item.points+'点<p>'+item.why+'</p>'+
+        '<button class="link replay" data-review="'+i+'" '+(player?.available()?'':'disabled')+'>'+icon('sound')+(item.part===3?'この質問':'この小問')+'を聞き直す</button>'+
         '<details><summary>'+(item.part===3?'質問の英文':'放送された英文')+'</summary>'+transcript(item)+'</details></div>':'')+'</fieldset>';
   }
   function setPart(p,scroll=false){
@@ -91,7 +93,7 @@ export function initListening({items,speech,timeline},startEnglish){
     $('backPart').hidden=part===1;
     $('forwardPart').hidden=part===3;
     const intro='<div class="quiz-intro"><p>'+instructions[p]+'</p><button class="link" data-listen="'+p+'" '+(player?.available()?'':'disabled')+'>'+icon('play')+'問'+p+'だけ再生</button></div>';
-    const text=graded&&part===3?'<details class="talk"><summary>スピーチの全文を読む</summary>'+speech.map(t=>'<p lang="en">'+t+'</p>').join('')+'</details>':'';
+    const text=graded&&part===3?'<details class="talk"><summary>スピーチの全文を読む</summary><button class="link replay" data-review="talk" '+(player?.available()?'':'disabled')+'>'+icon('sound')+'スピーチだけ聞き直す</button>'+speech.map(t=>'<p lang="en">'+t+'</p>').join('')+'</details>':'';
     $('exercise').innerHTML=intro+text+items.map((it,i)=>it.part===part?card(it,i):'').join('');
     tally();
     if(scroll){
@@ -126,7 +128,26 @@ export function initListening({items,speech,timeline},startEnglish){
     answers[Number(e.target.dataset.index)]=e.target.value;
     record();tally();
   };
-  $('exercise').onclick=e=>{if(e.target.closest('[data-listen]')) player.playPart(part);};
+  function review(which){
+    if(!graded||!player.available()) return;
+    if(which==='talk'){
+      player.playReview(speech.map((text,j)=>({role:'A',text,pause:j<speech.length-1?.65:0,title:'復習　問3　スピーチ'})));
+      return;
+    }
+    const item=items[Number(which)];
+    const title='復習　問'+item.part+'　No. '+item.num;
+    if(item.part===1){
+      player.playReview(item.script.map(([role,text],j)=>({role,text,title,pause:j<item.script.length-1?.42:0})));
+    }else{
+      const cue=timeline.find(c=>c.part===item.part&&c.text.includes(item.script));
+      if(cue) player.playReview([{role:cue.role,text:item.script,title,pause:0}]);
+    }
+  }
+  $('exercise').onclick=e=>{
+    if(e.target.closest('[data-listen]')) player.playPart(part);
+    const replay=e.target.closest('[data-review]');
+    if(replay) review(replay.dataset.review);
+  };
   $('submitQuiz').onclick=async()=>{
     if(!count()||graded) return;
     if(count()<10&&!await message('未解答が'+(10-count())+'問あります','未解答を0点として採点します。続けますか？','採点する','解答に戻る')) return;
@@ -136,10 +157,25 @@ export function initListening({items,speech,timeline},startEnglish){
   $('backPart').onclick=()=>setPart(Math.max(1,part-1),true);
   $('forwardPart').onclick=()=>setPart(Math.min(3,part+1),true);
   $('retry').onclick=reset;
+  function markPlaying(cue){
+    const old=document.querySelector('.playing-now');
+    const num=cue?.title.match(/No\.\s*(\d+)/)?.[1]||(cue?.title.includes('確認')?1:null);
+    const idx=cue&&num?items.findIndex(it=>it.part===cue.part&&it.num===Number(num)):-1;
+    const next=idx<0?null:$('task'+idx);
+    if(old===next) return;
+    old?.classList.remove('playing-now');
+    if(next){
+      next.classList.add('playing-now');
+      if($('follow').checked&&!graded){
+        next.style.scrollMarginTop=($('deck').offsetHeight+14)+'px';
+        gotoTop(next);
+      }
+    }
+  }
   player=initPlayer(timeline,(p,follow=true)=>{
     const old=part;
     if(p!==old) setPart(p,follow&&$('deck').getBoundingClientRect().top<=10);
-  });
+  },markPlaying);
   $('englishStart').onclick=async()=>{
     if(!player.available()||!await startEnglish()) return;
     $('scope').value='0';

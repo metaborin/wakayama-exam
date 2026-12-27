@@ -1,7 +1,7 @@
 import {$, icon, gotoTop} from './common.js';
 
 // 各発話と無音の長さは印刷用の台本と共通。再生中の得点や解答は読み上げない。
-export function initPlayer(timeline,onPart){
+export function initPlayer(timeline,onPart,onCue){
   const tts=('speechSynthesis' in window&&'SpeechSynthesisUtterance' in window)?window.speechSynthesis:null;
   let mode='idle',runID=0,list=[],index=0,deadline=0,remaining=0;
   let timeout,countdown,guard,active,voices=[],role={},currentPart=0,available=false;
@@ -21,8 +21,9 @@ export function initPlayer(timeline,onPart){
       $(name).disabled=running()||(!available&&name!=='scope');
     }
     $('voiceRefresh').disabled=running();
-    document.querySelectorAll('[data-listen]').forEach(b=>b.disabled=running()||!available);
+    document.querySelectorAll('[data-listen],[data-review]').forEach(b=>b.disabled=running()||!available);
     status(text);
+    if(!running()) onCue(null);
   }
 
   function findVoices(){
@@ -126,22 +127,24 @@ export function initPlayer(timeline,onPart){
       onPart(currentPart);
     }
     status(item.title);
+    if(item.part) onCue(item);
     const next=()=>{if(id===runID){index++;run(id);}};
     const gap=()=>wait(1000*item.pause,id,next);
     if(rest>0) wait(rest,id,next);
     else if(item.text) speak(item.text,item.role,id,gap);
     else gap();
   }
-  function start(trial=false,selection=$('scope').value){
+  function start(trial=false,review=null){
+    const selection=$('scope').value;
     if(!available||running()) return;
     stopTimers();
     const pick=name=>voices.find(v=>v.voiceURI===$(name).value)||voices[0];
     const A=pick('roleA'),B=pick('roleB');
     role={A,B,guide:voices.find(v=>v!==A&&v!==B&&/^en-US/i.test(v.lang))||B};
-    list=trial?[
+    list=review || (trial?[
       {role:'A',text:'Hello. Can you hear me clearly?',pause:.45,title:'音声テスト中'},
       {role:'B',text:'Yes, I can. Thank you.',pause:0,title:'音声テスト中'}
-    ]:timeline.filter(cue=>selection==='0'||String(cue.part)===selection);
+    ]:timeline.filter(cue=>selection==='0'||String(cue.part)===selection));
     // ネットワーク音声やモバイルでは長い発話を文末で区切る。
     if(!trial) list=list.flatMap(cue=>{
       const v=role[cue.role];
@@ -185,7 +188,9 @@ export function initPlayer(timeline,onPart){
   findVoices();
   setTimeout(()=>{if(!voices.length) findVoices();},1500);
   window.addEventListener('pagehide',stop);
-  return {stop,available:()=>available&&!running(),playPart(part){
+  return {stop,available:()=>available&&!running(),playReview(rows){
+    if(rows.length) start(false,rows);
+  },playPart(part){
     if(running()||!available) return;
     $('scope').value=String(part);
     gotoTop($('deck'));
