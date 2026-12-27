@@ -1,0 +1,10 @@
+# ローカルの確認用ファイル
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.env
+.env.*
+node_modules/
+.cache/
+tmp/

@@ -1,0 +1,513 @@
+{
+ "items": [
+  {
+   "part": 1,
+   "num": 1,
+   "prompt": "バス停で待ち合わせる時刻はいつですか。",
+   "choices": [
+    "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 142 112\" style=\"display:block;width:137px;max-width:100%;margin:auto;font-size:15px\" fill=\"#fff\" stroke=\"#182430\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><circle cx=\"71\" cy=\"57\" r=\"48\" fill=\"white\"></circle><path d=\"M71.0,14.0 L71.0,10.0\"></path><text x=\"71.0\" y=\"25.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"#142331\" font-family=\"Arial\" font-weight=\"bold\" font-size=\"12\">12</text><path d=\"M92.5,19.760907637269135 L94.5,16.296806022131378\"></path><path d=\"M108.23909236273086,35.5 L111.70319397786861,33.5\"></path><path d=\"M114.0,57.0 L118.0,57.0\"></path><text x=\"107.0\" y=\"61.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"#142331\" font-family=\"Arial\" font-weight=\"bold\" font-size=\"12\">3</text><path d=\"M108.23909236273087,78.49999999999999 L111.70319397786862,80.49999999999999\"></path><path d=\"M92.5,94.23909236273087 L94.5,97.70319397786862\"></path><path d=\"M71.0,100.0 L71.0,104.0\"></path><text x=\"71.0\" y=\"97.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"#142331\" font-family=\"Arial\" font-weight=\"bold\" font-size=\"12\">6</text><path d=\"M49.500000000000014,94.23909236273087 L47.500000000000014,97.70319397786862\"></path><path d=\"M33.76090763726914,78.50000000000001 L30.296806022131392,80.50000000000003\"></path><path d=\"M28.0,57.00000000000001 L24.0,57.00000000000001\"></path><text x=\"35.0\" y=\"61.00000000000001\" text-anchor=\"middle\" stroke=\"none\" fill=\"#142331\" font-family=\"Arial\" font-weight=\"bold\" font-size=\"12\">9</text><path d=\"M33.76090763726914,35.5 L30.296806022131385,33.5\"></path><path d=\"M49.499999999999986,19.76090763726915 L47.49999999999998,16.2968060221314\"></path><path d=\"M71,57 L52.522409349774264,64.65366864730179\" stroke-width=\"4\" stroke-linecap=\"round\"></path><path d=\"M71,57 L99.0,57.0\" stroke-width=\"2.25\" stroke-linecap=\"round\"></path><circle cx=\"71\" cy=\"57\" r=\"3\" fill=\"#182430\" stroke=\"none\"></circle></svg>",
+    "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 142 112\" style=\"display:block;width:137px;max-width:100%;margin:auto;font-size:15px\" fill=\"#fff\" stroke=\"#182430\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><circle cx=\"71\" cy=\"57\" r=\"48\" fill=\"white\"></circle><path d=\"M71.0,14.0 L71.0,10.0\"></path><text x=\"71.0\" y=\"25.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"#142331\" font-family=\"Arial\" font-weight=\"bold\" font-size=\"12\">12</text><path d=\"M92.5,19.760907637269135 L94.5,16.296806022131378\"></path><path d=\"M108.23909236273086,35.5 L111.70319397786861,33.5\"></path><path d=\"M114.0,57.0 L118.0,57.0\"></path><text x=\"107.0\" y=\"61.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"#142331\" font-family=\"Arial\" font-weight=\"bold\" font-size=\"12\">3</text><path d=\"M108.23909236273087,78.49999999999999 L111.70319397786862,80.49999999999999\"></path><path d=\"M92.5,94.23909236273087 L94.5,97.70319397786862\"></path><path d=\"M71.0,100.0 L71.0,104.0\"></path><text x=\"71.0\" y=\"97.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"#142331\" font-family=\"Arial\" font-weight=\"bold\" font-size=\"12\">6</text><path d=\"M49.500000000000014,94.23909236273087 L47.500000000000014,97.70319397786862\"></path><path d=\"M33.76090763726914,78.50000000000001 L30.296806022131392,80.50000000000003\"></path><path d=\"M28.0,57.00000000000001 L24.0,57.00000000000001\"></path><text x=\"35.0\" y=\"61.00000000000001\" text-anchor=\"middle\" stroke=\"none\" fill=\"#142331\" font-family=\"Arial\" font-weight=\"bold\" font-size=\"12\">9</text><path d=\"M33.76090763726914,35.5 L30.296806022131385,33.5\"></path><path d=\"M49.499999999999986,19.76090763726915 L47.49999999999998,16.2968060221314\"></path><path d=\"M71,57 L51.68148347421864,62.17638090205041\" stroke-width=\"4\" stroke-linecap=\"round\"></path><path d=\"M71,57 L71.0,85.0\" stroke-width=\"2.25\" stroke-linecap=\"round\"></path><circle cx=\"71\" cy=\"57\" r=\"3\" fill=\"#182430\" stroke=\"none\"></circle></svg>",
+    "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 142 112\" style=\"display:block;width:137px;max-width:100%;margin:auto;font-size:15px\" fill=\"#fff\" stroke=\"#182430\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><circle cx=\"71\" cy=\"57\" r=\"48\" fill=\"white\"></circle><path d=\"M71.0,14.0 L71.0,10.0\"></path><text x=\"71.0\" y=\"25.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"#142331\" font-family=\"Arial\" font-weight=\"bold\" font-size=\"12\">12</text><path d=\"M92.5,19.760907637269135 L94.5,16.296806022131378\"></path><path d=\"M108.23909236273086,35.5 L111.70319397786861,33.5\"></path><path d=\"M114.0,57.0 L118.0,57.0\"></path><text x=\"107.0\" y=\"61.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"#142331\" font-family=\"Arial\" font-weight=\"bold\" font-size=\"12\">3</text><path d=\"M108.23909236273087,78.49999999999999 L111.70319397786862,80.49999999999999\"></path><path d=\"M92.5,94.23909236273087 L94.5,97.70319397786862\"></path><path d=\"M71.0,100.0 L71.0,104.0\"></path><text x=\"71.0\" y=\"97.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"#142331\" font-family=\"Arial\" font-weight=\"bold\" font-size=\"12\">6</text><path d=\"M49.500000000000014,94.23909236273087 L47.500000000000014,97.70319397786862\"></path><path d=\"M33.76090763726914,78.50000000000001 L30.296806022131392,80.50000000000003\"></path><path d=\"M28.0,57.00000000000001 L24.0,57.00000000000001\"></path><text x=\"35.0\" y=\"61.00000000000001\" text-anchor=\"middle\" stroke=\"none\" fill=\"#142331\" font-family=\"Arial\" font-weight=\"bold\" font-size=\"12\">9</text><path d=\"M33.76090763726914,35.5 L30.296806022131385,33.5\"></path><path d=\"M49.499999999999986,19.76090763726915 L47.49999999999998,16.2968060221314\"></path><path d=\"M71,57 L51.171102772523795,59.61052384440103\" stroke-width=\"4\" stroke-linecap=\"round\"></path><path d=\"M71,57 L43.0,57.00000000000001\" stroke-width=\"2.25\" stroke-linecap=\"round\"></path><circle cx=\"71\" cy=\"57\" r=\"3\" fill=\"#182430\" stroke=\"none\"></circle></svg>",
+    "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 142 112\" style=\"display:block;width:137px;max-width:100%;margin:auto;font-size:15px\" fill=\"#fff\" stroke=\"#182430\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><circle cx=\"71\" cy=\"57\" r=\"48\" fill=\"white\"></circle><path d=\"M71.0,14.0 L71.0,10.0\"></path><text x=\"71.0\" y=\"25.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"#142331\" font-family=\"Arial\" font-weight=\"bold\" font-size=\"12\">12</text><path d=\"M92.5,19.760907637269135 L94.5,16.296806022131378\"></path><path d=\"M108.23909236273086,35.5 L111.70319397786861,33.5\"></path><path d=\"M114.0,57.0 L118.0,57.0\"></path><text x=\"107.0\" y=\"61.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"#142331\" font-family=\"Arial\" font-weight=\"bold\" font-size=\"12\">3</text><path d=\"M108.23909236273087,78.49999999999999 L111.70319397786862,80.49999999999999\"></path><path d=\"M92.5,94.23909236273087 L94.5,97.70319397786862\"></path><path d=\"M71.0,100.0 L71.0,104.0\"></path><text x=\"71.0\" y=\"97.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"#142331\" font-family=\"Arial\" font-weight=\"bold\" font-size=\"12\">6</text><path d=\"M49.500000000000014,94.23909236273087 L47.500000000000014,97.70319397786862\"></path><path d=\"M33.76090763726914,78.50000000000001 L30.296806022131392,80.50000000000003\"></path><path d=\"M28.0,57.00000000000001 L24.0,57.00000000000001\"></path><text x=\"35.0\" y=\"61.00000000000001\" text-anchor=\"middle\" stroke=\"none\" fill=\"#142331\" font-family=\"Arial\" font-weight=\"bold\" font-size=\"12\">9</text><path d=\"M33.76090763726914,35.5 L30.296806022131385,33.5\"></path><path d=\"M49.499999999999986,19.76090763726915 L47.49999999999998,16.2968060221314\"></path><path d=\"M71,57 L51.0,57.00000000000001\" stroke-width=\"4\" stroke-linecap=\"round\"></path><path d=\"M71,57 L71.0,29.0\" stroke-width=\"2.25\" stroke-linecap=\"round\"></path><circle cx=\"71\" cy=\"57\" r=\"3\" fill=\"#182430\" stroke=\"none\"></circle></svg>"
+   ],
+   "answer": "C",
+   "points": 2,
+   "why": "バスが出るのは９時。待ち合わせは “fifteen minutes before that” なので、９時から15分引く。長針が９、短針が９の少し手前にある時計。",
+   "script": [
+    [
+     "A",
+     "What time does our bus leave tomorrow?"
+    ],
+    [
+     "B",
+     "At nine, but let's meet at the bus stop fifteen minutes before that."
+    ],
+    [
+     "A",
+     "OK. See you then."
+    ]
+   ]
+  },
+  {
+   "part": 1,
+   "num": 2,
+   "prompt": "帽子とバッグはどこにありますか。",
+   "choices": [
+    "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 159 104\" style=\"display:block;width:151px;max-width:100%;margin:auto;font-size:15px\" fill=\"#fff\" stroke=\"#182430\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><path d=\"M6,98 H155\" fill=\"none\" stroke=\"#83949f\" stroke-width=\"1\"></path><rect x=\"14\" y=\"47\" width=\"82\" height=\"5\" fill=\"#e5ecf0\"></rect><rect x=\"16\" y=\"52\" width=\"4\" height=\"46\" fill=\"#e5ecf0\"></rect><rect x=\"90\" y=\"52\" width=\"4\" height=\"46\" fill=\"#e5ecf0\"></rect><rect x=\"112\" y=\"64\" width=\"37\" height=\"5\" fill=\"#e5ecf0\"></rect><rect x=\"145\" y=\"30\" width=\"4\" height=\"68\" fill=\"#e5ecf0\"></rect><rect x=\"113\" y=\"69\" width=\"4\" height=\"29\" fill=\"#e5ecf0\"></rect><g transform=\"translate(38 97)\"><path d=\"M-4,-17 v-5 h8 v5\" fill=\"none\"></path><rect x=\"-10\" y=\"-18\" width=\"20\" height=\"18\" fill=\"#d7e0e6\" rx=\"4\"></rect><rect x=\"-7\" y=\"-10\" width=\"14\" height=\"8\" fill=\"#ffffff\" rx=\"2\"></rect></g><g transform=\"translate(126 64)\"><path fill=\"#607588\" stroke-width=\"1.25\" d=\"M-14,0 C-14,-20 9,-20 9,-4 L17,0 Z\"></path><path d=\"M-4,-3 L10,-3\" stroke=\"#eefaff\"></path><circle cx=\"-3\" cy=\"-14\" r=\"1.6\" fill=\"#182430\" stroke=\"none\"></circle></g></svg>",
+    "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 159 104\" style=\"display:block;width:151px;max-width:100%;margin:auto;font-size:15px\" fill=\"#fff\" stroke=\"#182430\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><path d=\"M6,98 H155\" fill=\"none\" stroke=\"#83949f\" stroke-width=\"1\"></path><rect x=\"14\" y=\"47\" width=\"82\" height=\"5\" fill=\"#e5ecf0\"></rect><rect x=\"16\" y=\"52\" width=\"4\" height=\"46\" fill=\"#e5ecf0\"></rect><rect x=\"90\" y=\"52\" width=\"4\" height=\"46\" fill=\"#e5ecf0\"></rect><rect x=\"112\" y=\"64\" width=\"37\" height=\"5\" fill=\"#e5ecf0\"></rect><rect x=\"145\" y=\"30\" width=\"4\" height=\"68\" fill=\"#e5ecf0\"></rect><rect x=\"113\" y=\"69\" width=\"4\" height=\"29\" fill=\"#e5ecf0\"></rect><g transform=\"translate(38 47)\"><path d=\"M-4,-17 v-5 h8 v5\" fill=\"none\"></path><rect x=\"-10\" y=\"-18\" width=\"20\" height=\"18\" fill=\"#d7e0e6\" rx=\"4\"></rect><rect x=\"-7\" y=\"-10\" width=\"14\" height=\"8\" fill=\"#ffffff\" rx=\"2\"></rect></g><g transform=\"translate(70 47)\"><path fill=\"#607588\" stroke-width=\"1.25\" d=\"M-14,0 C-14,-20 9,-20 9,-4 L17,0 Z\"></path><path d=\"M-4,-3 L10,-3\" stroke=\"#eefaff\"></path><circle cx=\"-3\" cy=\"-14\" r=\"1.6\" fill=\"#182430\" stroke=\"none\"></circle></g></svg>",
+    "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 159 104\" style=\"display:block;width:151px;max-width:100%;margin:auto;font-size:15px\" fill=\"#fff\" stroke=\"#182430\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><path d=\"M6,98 H155\" fill=\"none\" stroke=\"#83949f\" stroke-width=\"1\"></path><rect x=\"14\" y=\"47\" width=\"82\" height=\"5\" fill=\"#e5ecf0\"></rect><rect x=\"16\" y=\"52\" width=\"4\" height=\"46\" fill=\"#e5ecf0\"></rect><rect x=\"90\" y=\"52\" width=\"4\" height=\"46\" fill=\"#e5ecf0\"></rect><rect x=\"112\" y=\"64\" width=\"37\" height=\"5\" fill=\"#e5ecf0\"></rect><rect x=\"145\" y=\"30\" width=\"4\" height=\"68\" fill=\"#e5ecf0\"></rect><rect x=\"113\" y=\"69\" width=\"4\" height=\"29\" fill=\"#e5ecf0\"></rect><g transform=\"translate(128 64)\"><path d=\"M-4,-17 v-5 h8 v5\" fill=\"none\"></path><rect x=\"-10\" y=\"-18\" width=\"20\" height=\"18\" fill=\"#d7e0e6\" rx=\"4\"></rect><rect x=\"-7\" y=\"-10\" width=\"14\" height=\"8\" fill=\"#ffffff\" rx=\"2\"></rect></g><g transform=\"translate(65 97)\"><path fill=\"#607588\" stroke-width=\"1.25\" d=\"M-14,0 C-14,-20 9,-20 9,-4 L17,0 Z\"></path><path d=\"M-4,-3 L10,-3\" stroke=\"#eefaff\"></path><circle cx=\"-3\" cy=\"-14\" r=\"1.6\" fill=\"#182430\" stroke=\"none\"></circle></g></svg>",
+    "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 159 104\" style=\"display:block;width:151px;max-width:100%;margin:auto;font-size:15px\" fill=\"#fff\" stroke=\"#182430\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><path d=\"M6,98 H155\" fill=\"none\" stroke=\"#83949f\" stroke-width=\"1\"></path><rect x=\"14\" y=\"47\" width=\"82\" height=\"5\" fill=\"#e5ecf0\"></rect><rect x=\"16\" y=\"52\" width=\"4\" height=\"46\" fill=\"#e5ecf0\"></rect><rect x=\"90\" y=\"52\" width=\"4\" height=\"46\" fill=\"#e5ecf0\"></rect><rect x=\"112\" y=\"64\" width=\"37\" height=\"5\" fill=\"#e5ecf0\"></rect><rect x=\"145\" y=\"30\" width=\"4\" height=\"68\" fill=\"#e5ecf0\"></rect><rect x=\"113\" y=\"69\" width=\"4\" height=\"29\" fill=\"#e5ecf0\"></rect><g transform=\"translate(38 97)\"><path d=\"M-4,-17 v-5 h8 v5\" fill=\"none\"></path><rect x=\"-10\" y=\"-18\" width=\"20\" height=\"18\" fill=\"#d7e0e6\" rx=\"4\"></rect><rect x=\"-7\" y=\"-10\" width=\"14\" height=\"8\" fill=\"#ffffff\" rx=\"2\"></rect></g><g transform=\"translate(70 97)\"><path fill=\"#607588\" stroke-width=\"1.25\" d=\"M-14,0 C-14,-20 9,-20 9,-4 L17,0 Z\"></path><path d=\"M-4,-3 L10,-3\" stroke=\"#eefaff\"></path><circle cx=\"-3\" cy=\"-14\" r=\"1.6\" fill=\"#182430\" stroke=\"none\"></circle></g></svg>"
+   ],
+   "answer": "D",
+   "points": 2,
+   "why": "“under the desk” で机の下、“next to your bag” でバッグの隣。Ｃでは帽子だけが机の下で、バッグは椅子の上にある。",
+   "script": [
+    [
+     "B",
+     "I can't find my cap. Is it on the chair?"
+    ],
+    [
+     "A",
+     "No. Look under the desk. It's next to your bag."
+    ],
+    [
+     "B",
+     "Oh, there it is. Thank you."
+    ]
+   ]
+  },
+  {
+   "part": 1,
+   "num": 3,
+   "prompt": "郵便局への行き方を表す図はどれですか。●から上に向かって出発し、〒が郵便局です。",
+   "choices": [
+    "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 159 126\" style=\"display:block;width:142px;max-width:100%;margin:auto;font-size:15px\" fill=\"#fff\" stroke=\"#182430\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"152\" height=\"120\" fill=\"#e5ecf0\"></rect><rect x=\"3\" y=\"33\" width=\"152\" height=\"16\" fill=\"white\" stroke=\"none\"></rect><path d=\"M3,33 L155,33\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M3,49 L155,49\" stroke=\"#83949f\" stroke-width=\"1\"></path><rect x=\"3\" y=\"77\" width=\"152\" height=\"16\" fill=\"white\" stroke=\"none\"></rect><path d=\"M3,77 L155,77\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M3,93 L155,93\" stroke=\"#83949f\" stroke-width=\"1\"></path><rect x=\"71\" y=\"3\" width=\"16\" height=\"120\" fill=\"white\" stroke=\"none\"></rect><path d=\"M71,3 L71,33\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M71,49 L71,77\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M71,93 L71,123\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M87,3 L87,33\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M87,49 L87,77\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M87,93 L87,123\" stroke=\"#83949f\" stroke-width=\"1\"></path><rect x=\"36\" y=\"9\" width=\"26\" height=\"20\" fill=\"white\"></rect><text x=\"49\" y=\"24\" text-anchor=\"middle\" stroke=\"none\" fill=\"#142331\" font-size=\"15\" font-weight=\"700\">〒</text><path d=\"M79,115 V41 H49\" fill=\"none\" stroke-width=\"2.4\"></path><circle cx=\"79\" cy=\"115\" r=\"3\" fill=\"#182430\" stroke=\"none\"></circle><path d=\"M55,36 L49,41 L55,46\" fill=\"none\" stroke-width=\"2.4\"></path></svg>",
+    "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 159 126\" style=\"display:block;width:142px;max-width:100%;margin:auto;font-size:15px\" fill=\"#fff\" stroke=\"#182430\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"152\" height=\"120\" fill=\"#e5ecf0\"></rect><rect x=\"3\" y=\"33\" width=\"152\" height=\"16\" fill=\"white\" stroke=\"none\"></rect><path d=\"M3,33 L155,33\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M3,49 L155,49\" stroke=\"#83949f\" stroke-width=\"1\"></path><rect x=\"3\" y=\"77\" width=\"152\" height=\"16\" fill=\"white\" stroke=\"none\"></rect><path d=\"M3,77 L155,77\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M3,93 L155,93\" stroke=\"#83949f\" stroke-width=\"1\"></path><rect x=\"71\" y=\"3\" width=\"16\" height=\"120\" fill=\"white\" stroke=\"none\"></rect><path d=\"M71,3 L71,33\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M71,49 L71,77\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M71,93 L71,123\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M87,3 L87,33\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M87,49 L87,77\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M87,93 L87,123\" stroke=\"#83949f\" stroke-width=\"1\"></path><rect x=\"96\" y=\"53\" width=\"26\" height=\"20\" fill=\"white\"></rect><text x=\"109\" y=\"68\" text-anchor=\"middle\" stroke=\"none\" fill=\"#142331\" font-size=\"15\" font-weight=\"700\">〒</text><path d=\"M79,115 V41 H109\" fill=\"none\" stroke-width=\"2.4\"></path><circle cx=\"79\" cy=\"115\" r=\"3\" fill=\"#182430\" stroke=\"none\"></circle><path d=\"M103,36 L109,41 L103,46\" fill=\"none\" stroke-width=\"2.4\"></path></svg>",
+    "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 159 126\" style=\"display:block;width:142px;max-width:100%;margin:auto;font-size:15px\" fill=\"#fff\" stroke=\"#182430\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"152\" height=\"120\" fill=\"#e5ecf0\"></rect><rect x=\"3\" y=\"33\" width=\"152\" height=\"16\" fill=\"white\" stroke=\"none\"></rect><path d=\"M3,33 L155,33\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M3,49 L155,49\" stroke=\"#83949f\" stroke-width=\"1\"></path><rect x=\"3\" y=\"77\" width=\"152\" height=\"16\" fill=\"white\" stroke=\"none\"></rect><path d=\"M3,77 L155,77\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M3,93 L155,93\" stroke=\"#83949f\" stroke-width=\"1\"></path><rect x=\"71\" y=\"3\" width=\"16\" height=\"120\" fill=\"white\" stroke=\"none\"></rect><path d=\"M71,3 L71,33\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M71,49 L71,77\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M71,93 L71,123\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M87,3 L87,33\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M87,49 L87,77\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M87,93 L87,123\" stroke=\"#83949f\" stroke-width=\"1\"></path><rect x=\"36\" y=\"53\" width=\"26\" height=\"20\" fill=\"white\"></rect><text x=\"49\" y=\"68\" text-anchor=\"middle\" stroke=\"none\" fill=\"#142331\" font-size=\"15\" font-weight=\"700\">〒</text><path d=\"M79,115 V85 H49\" fill=\"none\" stroke-width=\"2.4\"></path><circle cx=\"79\" cy=\"115\" r=\"3\" fill=\"#182430\" stroke=\"none\"></circle><path d=\"M55,80 L49,85 L55,90\" fill=\"none\" stroke-width=\"2.4\"></path></svg>",
+    "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 159 126\" style=\"display:block;width:142px;max-width:100%;margin:auto;font-size:15px\" fill=\"#fff\" stroke=\"#182430\" stroke-width=\"1.5\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"152\" height=\"120\" fill=\"#e5ecf0\"></rect><rect x=\"3\" y=\"33\" width=\"152\" height=\"16\" fill=\"white\" stroke=\"none\"></rect><path d=\"M3,33 L155,33\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M3,49 L155,49\" stroke=\"#83949f\" stroke-width=\"1\"></path><rect x=\"3\" y=\"77\" width=\"152\" height=\"16\" fill=\"white\" stroke=\"none\"></rect><path d=\"M3,77 L155,77\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M3,93 L155,93\" stroke=\"#83949f\" stroke-width=\"1\"></path><rect x=\"71\" y=\"3\" width=\"16\" height=\"120\" fill=\"white\" stroke=\"none\"></rect><path d=\"M71,3 L71,33\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M71,49 L71,77\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M71,93 L71,123\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M87,3 L87,33\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M87,49 L87,77\" stroke=\"#83949f\" stroke-width=\"1\"></path><path d=\"M87,93 L87,123\" stroke=\"#83949f\" stroke-width=\"1\"></path><rect x=\"36\" y=\"53\" width=\"26\" height=\"20\" fill=\"white\"></rect><text x=\"49\" y=\"68\" text-anchor=\"middle\" stroke=\"none\" fill=\"#142331\" font-size=\"15\" font-weight=\"700\">〒</text><path d=\"M79,115 V41 H49\" fill=\"none\" stroke-width=\"2.4\"></path><circle cx=\"79\" cy=\"115\" r=\"3\" fill=\"#182430\" stroke=\"none\"></circle><path d=\"M55,36 L49,41 L55,46\" fill=\"none\" stroke-width=\"2.4\"></path></svg>"
+   ],
+   "answer": "A",
+   "points": 2,
+   "why": "曲がる前は上に向かって進む。２番目の角で左折すると、進行方向から見て右は紙面の上側。Ｄは曲がった後の左右が反対。",
+   "script": [
+    [
+     "A",
+     "Excuse me. How can I get to the post office?"
+    ],
+    [
+     "B",
+     "Go straight and turn left at the second corner."
+    ],
+    [
+     "A",
+     "At the second corner?"
+    ],
+    [
+     "B",
+     "Yes. It's the first building on your right after you turn."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "num": 1,
+   "prompt": "学校の遠足について、先生が伝えた内容に合うものはどれですか。",
+   "choices": [
+    "The students will go by bus.",
+    "The students must meet at the station at eight thirty.",
+    "The students will have lunch at school.",
+    "The students must come back to school at four."
+   ],
+   "answer": "B",
+   "points": 2,
+   "why": "当初のバス利用から電車に変更された。学校には寄らず、弁当を持って駅へ行く。午後４時に戻る場所も駅。",
+   "script": "Hello, everyone. I have some news about our school trip next Friday. We planned to go to the lake by bus, but now we're going by train. Please come to the station at eight thirty. Don't go to school first. We will have lunch by the lake, so bring your own lunch. We'll come back to the station at four in the afternoon."
+  },
+  {
+   "part": 2,
+   "num": 2,
+   "prompt": "ルーシーの話の内容に合うものはどれですか。",
+   "choices": [
+    "She started studying Japanese last month.",
+    "She watches Japanese movies with her brother every Sunday now.",
+    "She is going to cook with her friend next weekend.",
+    "She gave her friend a book about cooking."
+   ],
+   "answer": "C",
+   "points": 2,
+   "why": "兄と映画を見たのは以前の話。先月、友達がルーシーに料理の本をくれた。最後の “she and I” は友達とルーシー。",
+   "script": "My name is Lucy. I started learning Japanese two years ago. At first, I watched Japanese movies with my brother every Sunday. Now he lives in another city, so I watch them alone. Last month, my Japanese friend gave me a book about cooking. Reading it is still difficult for me. Next weekend, she and I are going to make some Japanese food together."
+  },
+  {
+   "part": 3,
+   "num": 1,
+   "prompt": "She saw it _____.",
+   "choices": [
+    "at school",
+    "at the library",
+    "at home",
+    "at a station"
+   ],
+   "answer": "A",
+   "points": 3,
+   "why": "図書館が読み手を募集していたが、エマが掲示を見たのは “at school”。募集した場所と、掲示を見た場所を区別する。",
+   "script": "Where did Emma see the sign?"
+  },
+  {
+   "part": 3,
+   "num": 2,
+   "prompt": "_____ did.",
+   "choices": [
+    "Her mother",
+    "Her friend",
+    "Her teacher",
+    "Her little sister"
+   ],
+   "answer": "D",
+   "points": 3,
+   "why": "最初に王様の長い話を選び、家で妹に読み聞かせる練習をした。",
+   "script": "Who listened to Emma's first story at home?"
+  },
+  {
+   "part": 3,
+   "num": 3,
+   "prompt": "Because _____.",
+   "choices": [
+    "the pictures were too small",
+    "Emma was holding the book in front of her face",
+    "there were no pictures in it",
+    "Emma was in another room"
+   ],
+   "answer": "B",
+   "points": 3,
+   "why": "“in front of my face” が手掛かり。本の絵が妹の方を向いていなかった。",
+   "script": "Why couldn't the girl see the pictures?"
+  },
+  {
+   "part": 3,
+   "num": 4,
+   "prompt": "It was about _____.",
+   "choices": [
+    "a king",
+    "a boy",
+    "a dog",
+    "a library"
+   ],
+   "answer": "C",
+   "points": 3,
+   "why": "最初は王様の話。図書館で働く女性に助けてもらい、２番目に選んだのは犬の短い話。",
+   "script": "What was the second story about?"
+  },
+  {
+   "part": 3,
+   "num": 5,
+   "prompt": "They _____.",
+   "choices": [
+    "made a picture book",
+    "chose a name for the dog",
+    "helped a woman find her dog",
+    "drew pictures of a king"
+   ],
+   "answer": "B",
+   "points": 3,
+   "why": "子どもたちは一緒に名前を考え、Lucky を選んだ。決めたのはエマ一人ではない。放送台本は英語の解答・解説９〜10ページです。先に何も見ずに解き、聞き取れなかった箇所を台本で確かめてください。",
+   "script": "What did the children do together?"
+  }
+ ],
+ "speech": [
+  "Hi, everyone. I'm Emma. Today I'll talk about a special day at our town library. Last spring, I saw a sign at school. The library needed students to read picture books to young children. I love books, so I decided to try.",
+  "At first, I chose a long story about a king. I practiced reading it to my little sister. After three minutes, she said, “I want to look at the pictures, too.” I was holding the book in front of my face. She couldn't see anything!",
+  "I went to the library and asked a woman who worked there for help. She showed me how to hold a book so that everyone could see it. She also helped me choose a shorter story about a dog.",
+  "On Saturday, eight children came. When I showed them the first picture, a boy asked me the dog's name. I asked the children to think of a name together. They chose Lucky. Every time I said that name, they smiled. I learned that reading a book with children can be more exciting than just reading it to them."
+ ],
+ "timeline": [
+  {
+   "part": 1,
+   "title": "問１　絵の確認",
+   "role": "guide",
+   "text": "",
+   "pause": 10
+  },
+  {
+   "part": 1,
+   "title": "問１　No. 1",
+   "role": "guide",
+   "text": "Number 1.",
+   "pause": 1
+  },
+  {
+   "part": 1,
+   "title": "問１　No. 1",
+   "role": "A",
+   "text": "What time does our bus leave tomorrow?",
+   "pause": 0.42
+  },
+  {
+   "part": 1,
+   "title": "問１　No. 1",
+   "role": "B",
+   "text": "At nine, but let's meet at the bus stop fifteen minutes before that.",
+   "pause": 0.42
+  },
+  {
+   "part": 1,
+   "title": "問１　No. 1",
+   "role": "A",
+   "text": "OK. See you then.",
+   "pause": 5
+  },
+  {
+   "part": 1,
+   "title": "問１　No. 2",
+   "role": "guide",
+   "text": "Number 2.",
+   "pause": 1
+  },
+  {
+   "part": 1,
+   "title": "問１　No. 2",
+   "role": "B",
+   "text": "I can't find my cap. Is it on the chair?",
+   "pause": 0.42
+  },
+  {
+   "part": 1,
+   "title": "問１　No. 2",
+   "role": "A",
+   "text": "No. Look under the desk. It's next to your bag.",
+   "pause": 0.42
+  },
+  {
+   "part": 1,
+   "title": "問１　No. 2",
+   "role": "B",
+   "text": "Oh, there it is. Thank you.",
+   "pause": 5
+  },
+  {
+   "part": 1,
+   "title": "問１　No. 3",
+   "role": "guide",
+   "text": "Number 3.",
+   "pause": 1
+  },
+  {
+   "part": 1,
+   "title": "問１　No. 3",
+   "role": "A",
+   "text": "Excuse me. How can I get to the post office?",
+   "pause": 0.42
+  },
+  {
+   "part": 1,
+   "title": "問１　No. 3",
+   "role": "B",
+   "text": "Go straight and turn left at the second corner.",
+   "pause": 0.42
+  },
+  {
+   "part": 1,
+   "title": "問１　No. 3",
+   "role": "A",
+   "text": "At the second corner?",
+   "pause": 0.42
+  },
+  {
+   "part": 1,
+   "title": "問１　No. 3",
+   "role": "B",
+   "text": "Yes. It's the first building on your right after you turn.",
+   "pause": 5
+  },
+  {
+   "part": 2,
+   "title": "問２　設問の確認",
+   "role": "guide",
+   "text": "",
+   "pause": 9
+  },
+  {
+   "part": 2,
+   "title": "問２　No. 1",
+   "role": "guide",
+   "text": "Part two. Number 1.",
+   "pause": 2
+  },
+  {
+   "part": 2,
+   "title": "問２　No. 1　1 回目",
+   "role": "B",
+   "text": "Hello, everyone. I have some news about our school trip next Friday. We planned to go to the lake by bus, but now we're going by train. Please come to the station at eight thirty. Don't go to school first. We will have lunch by the lake, so bring your own lunch. We'll come back to the station at four in the afternoon.",
+   "pause": 2
+  },
+  {
+   "part": 2,
+   "title": "問２　No. 1",
+   "role": "guide",
+   "text": "Once more.",
+   "pause": 0.7
+  },
+  {
+   "part": 2,
+   "title": "問２　No. 1　2 回目",
+   "role": "B",
+   "text": "Hello, everyone. I have some news about our school trip next Friday. We planned to go to the lake by bus, but now we're going by train. Please come to the station at eight thirty. Don't go to school first. We will have lunch by the lake, so bring your own lunch. We'll come back to the station at four in the afternoon.",
+   "pause": 7
+  },
+  {
+   "part": 2,
+   "title": "問２　No. 2",
+   "role": "guide",
+   "text": "Number 2.",
+   "pause": 2
+  },
+  {
+   "part": 2,
+   "title": "問２　No. 2　1 回目",
+   "role": "A",
+   "text": "My name is Lucy. I started learning Japanese two years ago. At first, I watched Japanese movies with my brother every Sunday. Now he lives in another city, so I watch them alone. Last month, my Japanese friend gave me a book about cooking. Reading it is still difficult for me. Next weekend, she and I are going to make some Japanese food together.",
+   "pause": 2
+  },
+  {
+   "part": 2,
+   "title": "問２　No. 2",
+   "role": "guide",
+   "text": "Once more.",
+   "pause": 0.7
+  },
+  {
+   "part": 2,
+   "title": "問２　No. 2　2 回目",
+   "role": "A",
+   "text": "My name is Lucy. I started learning Japanese two years ago. At first, I watched Japanese movies with my brother every Sunday. Now he lives in another city, so I watch them alone. Last month, my Japanese friend gave me a book about cooking. Reading it is still difficult for me. Next weekend, she and I are going to make some Japanese food together.",
+   "pause": 7
+  },
+  {
+   "part": 3,
+   "title": "問３　設問の確認",
+   "role": "guide",
+   "text": "Part three.",
+   "pause": 10
+  },
+  {
+   "part": 3,
+   "title": "問３　スピーチ　1 回目",
+   "role": "A",
+   "text": "Hi, everyone. I'm Emma. Today I'll talk about a special day at our town library. Last spring, I saw a sign at school. The library needed students to read picture books to young children. I love books, so I decided to try.",
+   "pause": 0.65
+  },
+  {
+   "part": 3,
+   "title": "問３　スピーチ　1 回目",
+   "role": "A",
+   "text": "At first, I chose a long story about a king. I practiced reading it to my little sister. After three minutes, she said, “I want to look at the pictures, too.” I was holding the book in front of my face. She couldn't see anything!",
+   "pause": 0.65
+  },
+  {
+   "part": 3,
+   "title": "問３　スピーチ　1 回目",
+   "role": "A",
+   "text": "I went to the library and asked a woman who worked there for help. She showed me how to hold a book so that everyone could see it. She also helped me choose a shorter story about a dog.",
+   "pause": 0.65
+  },
+  {
+   "part": 3,
+   "title": "問３　スピーチ　1 回目",
+   "role": "A",
+   "text": "On Saturday, eight children came. When I showed them the first picture, a boy asked me the dog's name. I asked the children to think of a name together. They chose Lucky. Every time I said that name, they smiled. I learned that reading a book with children can be more exciting than just reading it to them.",
+   "pause": 1.7
+  },
+  {
+   "part": 3,
+   "title": "問３　No. 1　1 回目",
+   "role": "B",
+   "text": "Question 1. Where did Emma see the sign?",
+   "pause": 4
+  },
+  {
+   "part": 3,
+   "title": "問３　No. 2　1 回目",
+   "role": "B",
+   "text": "Question 2. Who listened to Emma's first story at home?",
+   "pause": 4
+  },
+  {
+   "part": 3,
+   "title": "問３　No. 3　1 回目",
+   "role": "B",
+   "text": "Question 3. Why couldn't the girl see the pictures?",
+   "pause": 4
+  },
+  {
+   "part": 3,
+   "title": "問３　No. 4　1 回目",
+   "role": "B",
+   "text": "Question 4. What was the second story about?",
+   "pause": 4
+  },
+  {
+   "part": 3,
+   "title": "問３　No. 5　1 回目",
+   "role": "B",
+   "text": "Question 5. What did the children do together?",
+   "pause": 4
+  },
+  {
+   "part": 3,
+   "title": "問３　２回目",
+   "role": "guide",
+   "text": "Once more.",
+   "pause": 1
+  },
+  {
+   "part": 3,
+   "title": "問３　スピーチ　2 回目",
+   "role": "A",
+   "text": "Hi, everyone. I'm Emma. Today I'll talk about a special day at our town library. Last spring, I saw a sign at school. The library needed students to read picture books to young children. I love books, so I decided to try.",
+   "pause": 0.65
+  },
+  {
+   "part": 3,
+   "title": "問３　スピーチ　2 回目",
+   "role": "A",
+   "text": "At first, I chose a long story about a king. I practiced reading it to my little sister. After three minutes, she said, “I want to look at the pictures, too.” I was holding the book in front of my face. She couldn't see anything!",
+   "pause": 0.65
+  },
+  {
+   "part": 3,
+   "title": "問３　スピーチ　2 回目",
+   "role": "A",
+   "text": "I went to the library and asked a woman who worked there for help. She showed me how to hold a book so that everyone could see it. She also helped me choose a shorter story about a dog.",
+   "pause": 0.65
+  },
+  {
+   "part": 3,
+   "title": "問３　スピーチ　2 回目",
+   "role": "A",
+   "text": "On Saturday, eight children came. When I showed them the first picture, a boy asked me the dog's name. I asked the children to think of a name together. They chose Lucky. Every time I said that name, they smiled. I learned that reading a book with children can be more exciting than just reading it to them.",
+   "pause": 1.7
+  },
+  {
+   "part": 3,
+   "title": "問３　No. 1　2 回目",
+   "role": "B",
+   "text": "Question 1. Where did Emma see the sign?",
+   "pause": 4
+  },
+  {
+   "part": 3,
+   "title": "問３　No. 2　2 回目",
+   "role": "B",
+   "text": "Question 2. Who listened to Emma's first story at home?",
+   "pause": 4
+  },
+  {
+   "part": 3,
+   "title": "問３　No. 3　2 回目",
+   "role": "B",
+   "text": "Question 3. Why couldn't the girl see the pictures?",
+   "pause": 4
+  },
+  {
+   "part": 3,
+   "title": "問３　No. 4　2 回目",
+   "role": "B",
+   "text": "Question 4. What was the second story about?",
+   "pause": 4
+  },
+  {
+   "part": 3,
+   "title": "問３　No. 5　2 回目",
+   "role": "B",
+   "text": "Question 5. What did the children do together?",
+   "pause": 4
+  },
+  {
+   "part": 3,
+   "title": "放送終了",
+   "role": "guide",
+   "text": "This is the end of the listening test.",
+   "pause": 0
+  }
+ ]
+}

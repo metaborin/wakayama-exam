@@ -1,0 +1,515 @@
+{
+ "2026": {
+  "label": "令和8年度",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/500200/d00221870.html",
+  "data": {
+   "国語": {
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00221870_d/fil/R8_kokugo_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00221870_d/fil/R8_kokugo_sai.pdf"
+   },
+   "社会": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00221870_d/fil/R8_syakai_mon.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00221870_d/fil/R8_syakai_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00221870_d/fil/R8_syakai_sai.pdf"
+   },
+   "数学": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00221870_d/fil/R8_suugaku_mon.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00221870_d/fil/R8_suugaku_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00221870_d/fil/R8_suugaku_sai.pdf"
+   },
+   "理科": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00221870_d/fil/R8_rika_mon.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00221870_d/fil/R8_rika_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00221870_d/fil/R8_rika_sai.pdf"
+   },
+   "英語": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00221870_d/fil/R8_eigo_mon.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00221870_d/fil/R8_eigo_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00221870_d/fil/R8_eigo_sai.pdf",
+    "放送台本": "https://www.pref.wakayama.lg.jp/prefg/500200/d00221870_d/fil/R8_eigo_dai.pdf"
+   }
+  },
+  "report": "https://www.pref.wakayama.lg.jp/prefg/500200/d00222157_d/fil/08kekkanogaiyou.pdf"
+ },
+ "2025": {
+  "label": "令和7年度",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/500200/d00219722.html",
+  "data": {
+   "国語": {
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00219722_d/fil/R7_kokugo_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00219722_d/fil/R7_kokugo_sai.pdf"
+   },
+   "社会": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00219722_d/fil/R7_syakai_mon.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00219722_d/fil/R7_syakai_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00219722_d/fil/R7_syakai_sai.pdf"
+   },
+   "数学": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00219722_d/fil/R7_suugaku_mon.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00219722_d/fil/R7_suugaku_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00219722_d/fil/R7_suugaku_sai.pdf"
+   },
+   "理科": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00219722_d/fil/R7_rika_mon.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00219722_d/fil/R7_rika_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00219722_d/fil/R7_rika_sai.pdf"
+   },
+   "英語": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00219722_d/fil/R7_eigo_mon.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00219722_d/fil/R7_eigo_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00219722_d/fil/R7_eigo_sai.pdf",
+    "放送台本": "https://www.pref.wakayama.lg.jp/prefg/500200/d00219722_d/fil/R7_eigo_dai.pdf"
+   }
+  },
+  "report": "https://www.pref.wakayama.lg.jp/prefg/500200/d00219965_d/fil/r7_kekkatogaiyou.pdf"
+ },
+ "2024": {
+  "label": "令和6年度",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/500200/d00216307.html",
+  "data": {
+   "国語": {
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00216307_d/fil/R6_kokugo_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00216307_d/fil/R6_kokugo_sai.pdf"
+   },
+   "社会": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00216307_d/fil/R6_syakai_mon.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00216307_d/fil/R6_syakai_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00216307_d/fil/R6_syakai_sai.pdf"
+   },
+   "数学": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00216307_d/fil/R6_suugaku_mon.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00216307_d/fil/R6_suugaku_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00216307_d/fil/R6_suugaku_sai.pdf"
+   },
+   "理科": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00216307_d/fil/R6_rika_mon.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00216307_d/fil/R6_rika_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00216307_d/fil/R6_rika_sai.pdf"
+   },
+   "英語": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00216307_d/fil/R6_eigo_mon.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00216307_d/fil/R6_eigo_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00216307_d/fil/R6_eigo_sai.pdf",
+    "放送台本": "https://www.pref.wakayama.lg.jp/prefg/500200/d00216307_d/fil/R6_eigo_dai.pdf"
+   }
+  },
+  "report": "https://www.pref.wakayama.lg.jp/prefg/500200/d00217752_d/fil/r6_kekkatogaiyou.pdf"
+ },
+ "2023": {
+  "label": "令和5年度",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/500200/d00212812.html",
+  "data": {
+   "国語": {
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00212812_d/fil/02R5kokugo_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00212812_d/fil/03R5kokugo_sai.pdf"
+   },
+   "社会": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00212812_d/fil/11R5shakai_monf.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00212812_d/fil/12R5shakai_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00212812_d/fil/13R5shakai_sai.pdf"
+   },
+   "数学": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00212812_d/fil/21R5suugaku_monf.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00212812_d/fil/22R5suugaku_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00212812_d/fil/23R5suugaku_sai.pdf"
+   },
+   "理科": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00212812_d/fil/31R5rika_monf.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00212812_d/fil/32R5rika_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00212812_d/fil/33R5rika_sai.pdf"
+   },
+   "英語": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00212812_d/fil/41R5eigo_mon.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00212812_d/fil/42R5eigo_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00212812_d/fil/43R5eigo_sai.pdf",
+    "放送台本": "https://www.pref.wakayama.lg.jp/prefg/500200/d00212812_d/fil/44R5eigo_lisdai.pdf"
+   }
+  },
+  "report": "https://www.pref.wakayama.lg.jp/prefg/500200/d00217753_d/fil/r5_kekkanogaiyou.pdf"
+ },
+ "2022": {
+  "label": "令和4年度",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/500200/d00209910.html",
+  "data": {
+   "国語": {
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00209910_d/fil/16_R4kokugo_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00209910_d/fil/16_R4kokugo_sai.pdf"
+   },
+   "社会": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00209910_d/fil/04_R4shakai_monf.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00209910_d/fil/05_R4shakai_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00209910_d/fil/06_R4shakai_sai.pdf"
+   },
+   "数学": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00209910_d/fil/07_R4suugaku_mon.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00209910_d/fil/08_R4suugaku_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00209910_d/fil/09_R4suugaku_sai.pdf"
+   },
+   "理科": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00209910_d/fil/10_R4rika_monf.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00209910_d/fil/12_R4rika_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00209910_d/fil/11_R4rika_sai.pdf"
+   },
+   "英語": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00209910_d/fil/13_R4eigo_mon.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00209910_d/fil/15_R4eigo_kai.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00209910_d/fil/16_R4eigo_sai.pdf",
+    "放送台本": "https://www.pref.wakayama.lg.jp/prefg/500200/d00209910_d/fil/14_R4eigo_lisdai.pdf"
+   }
+  },
+  "report": "https://www.pref.wakayama.lg.jp/prefg/500200/d00217754_d/fil/r4_kekkanogaiyou.pdf"
+ },
+ "2021": {
+  "label": "令和3年度",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/500200/d00206803.html",
+  "data": {
+   "社会": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00206803_d/fil/r03syakai_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00206803_d/fil/r03syakai_kaito.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00206803_d/fil/r03syakai_saiten.pdf"
+   },
+   "数学": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00206803_d/fil/r03sugaku_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00206803_d/fil/r03sugaku_kaito.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00206803_d/fil/r03sugaku_saiten.pdf"
+   },
+   "理科": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00206803_d/fil/r03rika_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00206803_d/fil/r03rika_kaito.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00206803_d/fil/r03rika_saiten.pdf"
+   },
+   "英語": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00206803_d/fil/r03eigo_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00206803_d/fil/r03eigo_kaito.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00206803_d/fil/r03eigo_saiten.pdf",
+    "放送台本": "https://www.pref.wakayama.lg.jp/prefg/500200/d00206803_d/fil/r03eigo_daihon.pdf"
+   }
+  },
+  "report": "https://www.pref.wakayama.lg.jp/prefg/500200/d00217755_d/fil/r3_kekkanogaiyou.pdf"
+ },
+ "2020": {
+  "label": "令和2年度",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/500200/d00203604.html",
+  "data": {
+   "社会": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00203604_d/fil/r02syakai_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00203604_d/fil/r02syakai_kaito.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00203604_d/fil/r02syakai_saiten.pdf"
+   },
+   "数学": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00203604_d/fil/r02sugaku_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00203604_d/fil/r02sugaku_kaito.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00203604_d/fil/r02sugaku_saiten.pdf"
+   },
+   "理科": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00203604_d/fil/r02rika_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00203604_d/fil/r02rika_kaito.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00203604_d/fil/r02rika_saiten.pdf"
+   },
+   "英語": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00203604_d/fil/r02eigo_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00203604_d/fil/r02eigo_kaito.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00203604_d/fil/r02eigo_saiten.pdf",
+    "放送台本": "https://www.pref.wakayama.lg.jp/prefg/500200/d00203604_d/fil/r02eigo_listening.pdf"
+   }
+  },
+  "report": "https://www.pref.wakayama.lg.jp/prefg/500200/d00217756_d/fil/r2_kekkanogaiyou.pdf"
+ },
+ "2019": {
+  "label": "平成31年度",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/500200/d00201027.html",
+  "data": {
+   "社会": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00201027_d/fil/h31syakai_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00201027_d/fil/h31syakai_kaito.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00201027_d/fil/h31syakai_saiten.pdf"
+   },
+   "数学": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00201027_d/fil/h31sugaku_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00201027_d/fil/h31sugaku_kaito.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00201027_d/fil/h31sugaku_saiten.pdf"
+   },
+   "理科": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00201027_d/fil/h31rika_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00201027_d/fil/h31rika_kaito.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00201027_d/fil/h31rika_saiten.pdf"
+   },
+   "英語": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00201027_d/fil/h31eigo_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00201027_d/fil/h31eigo_kaito.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00201027_d/fil/h31eigo_saiten.pdf",
+    "放送台本": "https://www.pref.wakayama.lg.jp/prefg/500200/d00201027_d/fil/h31eigo_daihon.pdf"
+   }
+  }
+ },
+ "2018": {
+  "label": "平成30年度",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153627.html",
+  "data": {
+   "社会": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153627_d/fil/30shakai_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153627_d/fil/30shakai_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153627_d/fil/30shakai_saiten.pdf"
+   },
+   "数学": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153627_d/fil/30sugaku_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153627_d/fil/30sugaku_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153627_d/fil/30sugaku_saiten.pdf"
+   },
+   "理科": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153627_d/fil/30rika_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153627_d/fil/30rika_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153627_d/fil/30rika_saiten.pdf"
+   },
+   "英語": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153627_d/fil/30eigo_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153627_d/fil/30eigo_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153627_d/fil/30eigo_saiten.pdf",
+    "放送台本": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153627_d/fil/30eigo_listening.pdf"
+   }
+  }
+ },
+ "2017": {
+  "label": "平成29年度",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153624.html",
+  "data": {
+   "社会": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153624_d/fil/29shakai_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153624_d/fil/29shakai_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153624_d/fil/29shakai_saiten.pdf"
+   },
+   "数学": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153624_d/fil/29sugaku_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153624_d/fil/29sugaku_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153624_d/fil/29sugaku_saiten.pdf"
+   },
+   "理科": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153624_d/fil/29rika_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153624_d/fil/29rika_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153624_d/fil/29rika_saiten.pdf"
+   },
+   "英語": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153624_d/fil/29eigo_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153624_d/fil/29eigo_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153624_d/fil/29eigo_saiten.pdf",
+    "放送台本": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153624_d/fil/29eigo_listening.pdf"
+   }
+  }
+ },
+ "2016": {
+  "label": "平成28年度",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153630.html",
+  "data": {
+   "社会": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153630_d/fil/28shakai_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153630_d/fil/28shakai_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153630_d/fil/28shakai_saiten.pdf"
+   },
+   "数学": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153630_d/fil/28sugaku_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153630_d/fil/28sugaku_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153630_d/fil/28sugaku_saiten.pdf"
+   },
+   "理科": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153630_d/fil/28rika_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153630_d/fil/28rika_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153630_d/fil/28rika_saiten.pdf"
+   },
+   "英語": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153630_d/fil/28eigo_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153630_d/fil/28eigo_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153630_d/fil/28eigo_saiten.pdf",
+    "放送台本": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153630_d/fil/28eigo_listening.pdf"
+   }
+  }
+ },
+ "2015": {
+  "label": "平成27年度",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153632.html",
+  "data": {
+   "社会": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153632_d/fil/27shakai_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153632_d/fil/27shakai_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153632_d/fil/27shakai_saiten.pdf"
+   },
+   "数学": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153632_d/fil/27sugaku_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153632_d/fil/27sugaku_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153632_d/fil/27sugaku_saiten.pdf"
+   },
+   "理科": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153632_d/fil/27rika_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153632_d/fil/27rika_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153632_d/fil/27rika_saiten.pdf"
+   },
+   "英語": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153632_d/fil/27eigo_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153632_d/fil/27eigo_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153632_d/fil/27eigo_saiten.pdf",
+    "放送台本": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153632_d/fil/27eigo_listening.pdf"
+   }
+  }
+ },
+ "2014": {
+  "label": "平成26年度",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153634.html",
+  "data": {
+   "社会": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153634_d/fil/26shakai_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153634_d/fil/26shakai_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153634_d/fil/26shakai_saiten.pdf"
+   },
+   "数学": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153634_d/fil/26sugaku_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153634_d/fil/26sugaku_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153634_d/fil/26sugaku_saiten.pdf"
+   },
+   "理科": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153634_d/fil/26rika_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153634_d/fil/26rika_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153634_d/fil/26rika_saiten.pdf"
+   },
+   "英語": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153634_d/fil/26eigo_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153634_d/fil/26eigo_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153634_d/fil/26eigo_saiten.pdf",
+    "放送台本": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153634_d/fil/26eigo_listening.pdf"
+   }
+  }
+ },
+ "2013": {
+  "label": "平成25年度",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153679.html",
+  "data": {
+   "社会": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153679_d/fil/shakai_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153679_d/fil/shakai_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153679_d/fil/shakai_saiten.pdf"
+   },
+   "数学": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153679_d/fil/sugaku_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153679_d/fil/sugaku_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153679_d/fil/sugaku_saiten.pdf"
+   },
+   "理科": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153679_d/fil/rika_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153679_d/fil/rika_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153679_d/fil/rika_saiten.pdf"
+   },
+   "英語": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153679_d/fil/eigo_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153679_d/fil/eigo_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153679_d/fil/eigo_saiten.pdf",
+    "放送台本": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153679_d/fil/eigo_listening.pdf"
+   }
+  }
+ },
+ "2012": {
+  "label": "平成24年度",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153684.html",
+  "data": {
+   "社会": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153684_d/fil/shakai_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153684_d/fil/shakai_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153684_d/fil/shakai_saiten.pdf"
+   },
+   "数学": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153684_d/fil/sugaku_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153684_d/fil/sugaku_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153684_d/fil/sugaku_saiten.pdf"
+   },
+   "理科": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153684_d/fil/rika_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153684_d/fil/rika_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153684_d/fil/rika_saiten.pdf"
+   },
+   "英語": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153684_d/fil/eigo_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153684_d/fil/eigo_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153684_d/fil/eigo_saiten.pdf",
+    "放送台本": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153684_d/fil/eigo_listening.pdf"
+   }
+  }
+ },
+ "2011": {
+  "label": "平成23年度",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153687.html",
+  "data": {
+   "社会": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153687_d/fil/shakai_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153687_d/fil/shakai_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153687_d/fil/shakai_saiten.pdf"
+   },
+   "数学": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153687_d/fil/sugaku_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153687_d/fil/sugaku_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153687_d/fil/sugaku_saiten.pdf"
+   },
+   "理科": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153687_d/fil/rika_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153687_d/fil/rika_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153687_d/fil/rika_saiten.pdf"
+   },
+   "英語": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153687_d/fil/eigo_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153687_d/fil/eigo_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153687_d/fil/eigo_saiten.pdf",
+    "放送台本": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153687_d/fil/eigo_listening.pdf"
+   }
+  }
+ },
+ "2010": {
+  "label": "平成22年度",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153706.html",
+  "data": {
+   "社会": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153706_d/fil/shakai_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153706_d/fil/shakai_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153706_d/fil/shakai_saiten.pdf"
+   },
+   "数学": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153706_d/fil/sugaku_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153706_d/fil/sugaku_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153706_d/fil/sugaku_saiten.pdf"
+   },
+   "理科": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153706_d/fil/rika_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153706_d/fil/rika_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153706_d/fil/rika_saiten.pdf"
+   },
+   "英語": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153706_d/fil/eigo_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153706_d/fil/eigo_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153706_d/fil/eigo_saiten.pdf",
+    "放送台本": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153706_d/fil/eigo_listening.pdf"
+   }
+  }
+ },
+ "2009": {
+  "label": "平成21年度",
+  "url": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153709.html",
+  "data": {
+   "社会": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153709_d/fil/shakai_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153709_d/fil/shakai_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153709_d/fil/shakai_saiten.pdf"
+   },
+   "数学": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153709_d/fil/sugaku_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153709_d/fil/sugaku_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153709_d/fil/sugaku_saiten.pdf"
+   },
+   "理科": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153709_d/fil/rika_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153709_d/fil/rika_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153709_d/fil/rika_saiten.pdf"
+   },
+   "英語": {
+    "問題": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153709_d/fil/eigo_mondai.pdf",
+    "解答用紙": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153709_d/fil/eigo_kaitou.pdf",
+    "採点表": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153709_d/fil/eigo_saiten.pdf",
+    "放送台本": "https://www.pref.wakayama.lg.jp/prefg/500200/d00153709_d/fil/eigo_listening.pdf"
+   }
+  }
+ }
+}

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="description" content="和歌山県立高校の令和9年度（2027年度）一般選抜に向けた5教科のオリジナル予想問題。教科別に印刷して、英語リスニング、自己採点、過去の出題傾向の確認まで無料で利用できます。">
+  <meta name="theme-color" content="#0b6057">
+  <meta property="og:title" content="和歌山県立高校入試｜令和9年度 5教科の予想問題">
+  <meta property="og:description" content="印刷用の問題、解答用紙、解説と、画面で解ける英語リスニング。一般選抜対策の自主学習用教材です。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <title>和歌山県立高校入試｜令和9年度 5教科の予想問題</title>
+  <link rel="icon" href="assets/book.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="modulepreload" href="app.js">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <div id="site">
+    <header class="site-header">
+      <div class="frame topbar">
+        <a href="#home" class="brand" aria-label="和歌山 入試演習 ホーム"><img src="assets/book.svg" width="40" height="40" alt="">和歌山<span>入試演習</span></a>
+        <nav aria-label="メインメニュー" id="nav">
+          <a data-path="home" href="#home">予想問題</a>
+          <a data-path="listening" href="#listening">リスニング</a>
+          <a data-path="score" href="#score">自己採点</a>
+          <a data-path="archive" href="#archive">出題傾向・過去問</a>
+        </nav>
+        <div class="head-actions">
+          <button id="timer" class="time-btn" aria-haspopup="dialog"><span data-icon="timer"></span><span id="timerText">50分タイマー</span></button>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="route" id="page-home" aria-labelledby="homeTitle">
+        <div class="hero">
+          <div class="frame hero-in">
+            <div class="hero-content">
+              <div class="kicker"><strong>令和9年度</strong><span>2027年春　一般選抜対策</span></div>
+              <h1 id="homeTitle">和歌山県立高校入試<br><em>5教科</em>の予想問題</h1>
+              <p class="summary-wide">過去18年分の県教委資料をもとに作成した、オリジナル模試です。<br>各教科50分・100点。解答用紙と解説もそろっています。</p><p class="summary-small">県教委の過去18年分の資料をもとに作成。<br>各教科50分・100点、解答用紙と解説付きです。</p>
+              <div class="action-row">
+                <button data-print="all" class="primary large"><span data-icon="printer"></span>問題を印刷する</button>
+                <a class="outline large" href="#listening"><span data-icon="headphones"></span>リスニングを始める</a>
+              </div>
+            </div>
+            <img class="scenery" src="assets/wakayama.svg" width="790" height="444" fetchpriority="high" alt="">
+          </div>
+        </div>
+        <div class="frame library">
+          <div class="section-top">
+            <h2>教科を選ぶ</h2>
+            <a class="link" href="wakayama-r9.zip" download><span data-icon="download"></span>5教科一括ダウンロード <small>ZIP</small></a>
+          </div>
+          <div id="subjects" class="subject-list"></div>
+          <div class="file-row"><strong>5教科をまとめて開く</strong><div id="allBooks"></div></div>
+          <div class="section-top"><h2>学習ツール</h2></div>
+          <div class="feature-grid">
+            <a href="#listening"><span class="feature-icon" data-icon="headphones"></span><span><b>英語リスニング</b><small>画面で全10問に解答し、すぐに採点</small></span><span data-icon="next"></span></a>
+            <a href="#score"><span class="feature-icon" data-icon="checklist"></span><span><b>5教科の自己採点</b><small>小問ごとの解説と得点の集計</small></span><span data-icon="next"></span></a>
+            <a href="#archive"><span class="feature-icon" data-icon="chart"></span><span><b>出題傾向と公式過去問</b><small>2009〜2026年度の資料を探す</small></span><span data-icon="next"></span></a>
+          </div>
+          <details class="overview">
+            <summary>この模試の作成方法と試験時間 <span data-icon="down"></span></summary>
+            <div>
+              <p>社会・数学・理科・英語は2009〜2026年度の問題を調べ、直近の形式や配点を重視しました。国語の問題本文は県のサイトで公開されていないため、2020〜2026年度の検査結果の概要、2022〜2026年度の採点表と解答用紙を参考に、古文を含む本文を新しく作成しました。</p>
+              <p>一般選抜の学力検査は令和9年3月10日（水）です。時間割と各教科100点の配点は<a href="https://www.pref.wakayama.lg.jp/prefg/500200/d00222649_d/fil/youkou_1.pdf#page=27" target="_blank" rel="noopener">県の実施要項（27〜28ページ）</a>で確認できます。</p>
+              <div id="periods"></div>
+              <p>模試では学習用の数値、架空のアンケートや登場人物を使っています。個々の設問や採点基準は独自に作成したものです。</p>
+            </div>
+          </details>
+        </div>
+      </section>
+      <section class="route" id="page-listening" hidden aria-label="リスニング">
+        <div class="frame inside" id="listenBody"></div>
+      </section>
+      <section class="route" id="page-score" hidden aria-label="自己採点">
+        <div class="frame inside" id="scoreBody"></div>
+      </section>
+      <section class="route" id="page-archive" hidden aria-label="出題傾向と公式過去問">
+        <div class="frame inside" id="archiveBody"></div>
+      </section>
+      <noscript><div class="frame panel">音声と採点にはJavaScriptが必要です。次のPDFはそのまま開けます。<br><a href="pdf/all-questions.pdf">問題</a>　<a href="pdf/all-sheets.pdf">解答用紙</a>　<a href="pdf/all-answers.pdf">解答・解説</a>　<a href="pdf/script.pdf">放送台本</a></div></noscript>
+      <div class="frame" id="error" role="alert" hidden></div>
+    </main>
+    <footer>
+      <div class="frame footwrap">
+        <div><strong>和歌山 入試演習</strong><p>一般選抜に向けた自主学習用の非公式教材です。<br>実際の入試での出題を保証するものではありません。</p></div>
+        <div><a class="external" target="_blank" rel="noopener" href="https://www.pref.wakayama.lg.jp/prefg/500200/d00221979.html">県教育委員会の入試情報 <span data-icon="external"></span></a><button class="link" id="privacy">学習記録について</button></div>
+      </div>
+    </footer>
+  </div>
+  <dialog id="viewer" aria-label="教材プレビュー"></dialog>
+  <dialog id="printer" aria-label="教材の印刷設定"></dialog>
+  <dialog id="timebox" aria-label="50分タイマー"></dialog>
+  <dialog id="marking" aria-label="小問ごとの採点"></dialog>
+  <dialog id="alertbox" aria-labelledby="noticeTitle"></dialog>
+  <div id="toast" role="status" hidden></div>
+  <div id="paper" aria-hidden="true"></div>
+</body>
+</html>
